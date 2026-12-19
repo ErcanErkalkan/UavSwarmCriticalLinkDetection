@@ -1,20 +1,20 @@
 cff-version: 1.2.0
-message: "Cite the v1.0.0 research software and included synthetic S2 dataset using the version-specific Zenodo DOI. The complete seven-campaign historical raw archive is not included."
-title: "ACLD: Risk-Gated Partition Early Warning from Forecast Bridges in UAV Swarm Networks — Paper-Matched Research Artifacts"
+message: "Cite this version for its software and synthetic results. The historical v1.0.0 release has a separate DOI."
+title: "ACLD V72_RC — Simulation code, synthetic decision data and results for UAV swarm network warnings"
 type: software
+version: "V72_RC"
+date-released: 2026-12-19
+doi: "10.5281/zenodo.25405830"
+repository-code: "https://github.com/ErcanErkalkan/UavSwarmCriticalLinkDetection"
+url: "https://github.com/ErcanErkalkan/UavSwarmCriticalLinkDetection/tree/main/research_artifacts/V72_RC"
 authors:
-  - family-names: Erkalkan
-    given-names: Ercan
-    affiliation: Marmara University
-    email: ercan.erkalkan@marmara.edu.tr
-version: 1.0.0
-date-released: 2026-11-05
-doi: 10.5281/zenodo.23983336
-url: https://github.com/ErcanErkalkan/UavSwarmCriticalLinkDetection/releases/tag/v1.0.0
-repository-code: https://github.com/ErcanErkalkan/UavSwarmCriticalLinkDetection
+  - family-names: "Erkalkan"
+    given-names: "Ercan"
+    affiliation: "Marmara University"
+    orcid: "https://orcid.org/0000-0001-9259-7112"
 keywords:
-  - FANET
-  - UAV swarm
-  - partition early warning
-  - bridge localization
-  - reproducibility
+  - "UAV swarms"
+  - "network partition warnings"
+  - "synthetic data"
+  - "measurement uncertainty"
+  - "simulation"

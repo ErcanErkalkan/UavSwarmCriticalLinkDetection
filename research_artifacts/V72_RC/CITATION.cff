@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Cite this version for its software and synthetic results. The historical v1.0.0 release has a separate DOI."
+title: "ACLD V72_RC — Simulation code, synthetic decision data and results for UAV swarm network warnings"
+type: software
+version: "V72_RC"
+date-released: 2026-12-19
+doi: "10.5281/zenodo.25405830"
+repository-code: "https://github.com/ErcanErkalkan/UavSwarmCriticalLinkDetection"
+url: "https://github.com/ErcanErkalkan/UavSwarmCriticalLinkDetection/tree/main/research_artifacts/V72_RC"
+authors:
+  - family-names: "Erkalkan"
+    given-names: "Ercan"
+    affiliation: "Marmara University"
+    orcid: "https://orcid.org/0000-0001-9259-7112"
+keywords:
+  - "UAV swarms"
+  - "network partition warnings"
+  - "synthetic data"
+  - "measurement uncertainty"
+  - "simulation"

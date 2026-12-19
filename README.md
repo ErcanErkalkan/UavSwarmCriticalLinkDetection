@@ -1,6 +1,20 @@
+# ACLD V72_RC • Simulation code, data and results
+
+**19 December 2026** · [Browse the package](research_artifacts/V72_RC/) · [Download ZIP](research_artifacts/ACLD_V72_RC_Code_Data_Results.zip?raw=true) · [Zenodo](https://doi.org/10.5281/zenodo.25405830)
+
+This version includes the numerical experiments, 2,768,002 synthetic decision records and aggregate results for the primary and extension samples. Run `python verify_data.py` inside the V72_RC directory to check SHA-256 hashes and recompute 72 confusion matrices. The version contains no article or supplementary PDFs. Anyone with the public URL can identify the author.
+
+New original code is MIT licensed. Original simulation data and results are available under CC BY 4.0. See the [scope of each license](research_artifacts/V72_RC/LICENSE).
+
+ZIP SHA-256 `5e0fcd04cb4aca2b17fbc33660bb74c07e8a8e3abec5e62cd66aba326e739601`
+
+---
+
+## Historical releases
+
 # ACLD — paper-matched research version v1.0.0
 
-**Canonical paper-version directory:** [research_artifacts/v1.0.0](research_artifacts/v1.0.0/README.md) · [Version and SHA-256 lock](research_artifacts/v1.0.0/RELEASE_MANIFEST.json) · [Citation metadata](CITATION.cff)
+**Canonical paper-version directory:** [research_artifacts/v1.0.0](research_artifacts/v1.0.0/README.md) · [Version and SHA-256 lock](research_artifacts/v1.0.0/RELEASE_MANIFEST.json) · [Citation metadata](https://github.com/ErcanErkalkan/UavSwarmCriticalLinkDetection/blob/143ee2cfc9811d7b97c325cfd471349912cdae7f/CITATION.cff)
 
 The 5 November 2026 manuscript PDF, full LaTeX/figures/bibliography source, and curated 40-unit original synthetic S2 data are preserved in **one reconstructible version**. Two binary ZIP archives are stored as SHA-pinned parts for exact source and data archiving. GitHub Actions verifies every part and produces one downloadable release ZIP.
 
