@@ -28,7 +28,7 @@ jobs:
           if-no-files-found: error
           retention-days: 90
   attach-to-release:
-    if: github.event_name == 'release'
+    if: github.event_name == 'release' && github.event.release.tag_name == 'v1.0.0'
     needs: verify-and-package
     runs-on: ubuntu-latest
     permissions:

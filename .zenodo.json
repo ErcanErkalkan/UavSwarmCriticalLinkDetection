@@ -1,0 +1,24 @@
+{
+  "title": "UAV Swarm Critical Link Detection: Simulation Code, Synthetic Decision Data, Results, and Figures (v2.0.0)",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Erkalkan, Ercan",
+      "affiliation": "Marmara University",
+      "orcid": "0000-0001-9259-7112"
+    }
+  ],
+  "description": "Simulation code, C graph kernels, prespecified experiment protocols, automated verification tests, 2,768,002 compressed synthetic decision records, 24 aggregate numerical result tables, and 6 programmatically generated vector figures (Figure_1.pdf through Figure_6.pdf) for evaluating simulated UAV-swarm network partition warnings under position error, temporal dependence, observation delay, packet erasure, alternative reference definitions, and causal mitigation strategies. Reference labels describe simulated geometric graph transitions rather than measured field radio failures. No manuscript files, supplementary documents, or third-party raw datasets are distributed in research_artifacts/latest/. New original software in research_artifacts/latest/ is licensed under the MIT License; original synthetic simulation data, numerical results, and figures in research_artifacts/latest/data/, results/, and figures/ are licensed under CC BY 4.0. Historical release v1.0.0 and external third-party datasets retain their original terms.",
+  "keywords": [
+    "UAV swarms",
+    "network partition warnings",
+    "measurement uncertainty",
+    "temporal dependence",
+    "synthetic data",
+    "simulation",
+    "reproducibility"
+  ],
+  "notes": "Standalone SHA-256 and confusion-matrix verification: run python verify_data.py inside research_artifacts/latest/. Full test suite: run python -m pytest -q tests inside research_artifacts/latest/. External raw datasets are excluded; see research_artifacts/latest/reproducibility/THIRD_PARTY_LICENSES.md for licenses, DOIs, and required acknowledgements including the BMFTR/6G-ICAS4Mobility acknowledgement for the Oryx dataset."
+}
