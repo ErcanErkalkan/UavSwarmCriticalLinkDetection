@@ -1,6 +1,6 @@
 # UAV Swarm Critical Link Detection - Simulation Code, Synthetic Data, and Results
 
-**19 December 2026** · [Browse latest package](research_artifacts/latest/) · [Download ZIP](research_artifacts/ACLD_Code_Data_Results_Latest.zip?raw=true) · [Citation](CITATION.cff)
+**19 December 2026** · [Release `v2.0.0`](https://github.com/ErcanErkalkan/UavSwarmCriticalLinkDetection/releases/tag/v2.0.0) · [Zenodo DOI `10.5281/zenodo.25416426`](https://doi.org/10.5281/zenodo.25416426) · [Browse latest package](research_artifacts/latest/) · [Download ZIP](research_artifacts/ACLD_Code_Data_Results_Latest.zip?raw=true) · [Citation](CITATION.cff)
 
 This repository contains simulation code, C graph kernels, prespecified experiment protocols, automated verification tests, 2,768,002 compressed synthetic decision records, 24 aggregate numerical result tables, and 6 programmatically generated vector figures (`Figure_1.pdf` through `Figure_6.pdf`) for evaluating simulated UAV-swarm network partition warnings under position error, temporal dependence, observation delay, packet erasure, alternative reference definitions, and causal mitigation strategies.
 
