@@ -1,0 +1,29 @@
+dataset,scope,filename,expected_bytes,expected_sha256,doi,provider_url,group
+Oryx,uav1_to_Rx1,LocationTx.h5,31600,f560a5d303eca5740cfb0918fd9598ae9bb48da59d4c4e2a7030e8b2abc9902d,10.71758/refodat.60,https://doi.org/10.71758/refodat.60,core_rf_gpx
+Oryx,uav1_to_Rx1,LocationRx.h5,49600,fa0c316d38690007f979ba94256cca252b6078606f2773126085fb7c1bfcbc8e,10.71758/refodat.60,https://doi.org/10.71758/refodat.60,core_rf_gpx
+Oryx,uav1_to_Rx1,FrequencyResponses.h5,480967056,7c70d9fd4700850a0a272c83859078f2884f284e6766e85752d33c7f50e5c1c0,10.71758/refodat.60,https://doi.org/10.71758/refodat.60,core_rf_gpx
+Oryx,uav1_to_Rx2,LocationTx.h5,31600,f560a5d303eca5740cfb0918fd9598ae9bb48da59d4c4e2a7030e8b2abc9902d,10.71758/refodat.60,https://doi.org/10.71758/refodat.60,core_rf_gpx
+Oryx,uav1_to_Rx2,LocationRx.h5,49960,f1c6706db9f8c92173e88718407c403c2ef29f5cea04074e76edfdc98df4ac1e,10.71758/refodat.60,https://doi.org/10.71758/refodat.60,core_rf_gpx
+Oryx,uav1_to_Rx2,FrequencyResponses.h5,480967056,26fc3a615f0098bd27eeeb15c94da05ed74686b7ccd30d26bf2c94003d9f110f,10.71758/refodat.60,https://doi.org/10.71758/refodat.60,core_rf_gpx
+Oryx,uav1_to_Rx3,LocationTx.h5,31600,f560a5d303eca5740cfb0918fd9598ae9bb48da59d4c4e2a7030e8b2abc9902d,10.71758/refodat.60,https://doi.org/10.71758/refodat.60,core_rf_gpx
+Oryx,uav1_to_Rx3,LocationRx.h5,49600,ea4dbc54d3de7f222891a8dc6d623cc09e0716ecc2d3e03b57f72b0cc8827ab4,10.71758/refodat.60,https://doi.org/10.71758/refodat.60,core_rf_gpx
+Oryx,uav1_to_Rx3,FrequencyResponses.h5,480967056,9c7546f1d877b9dc5e9cd8ef4a1faf3c37f4e49420ab91bb819778530471e6f7,10.71758/refodat.60,https://doi.org/10.71758/refodat.60,core_rf_gpx
+Oryx,uav1_to_Rx4,LocationTx.h5,31600,f560a5d303eca5740cfb0918fd9598ae9bb48da59d4c4e2a7030e8b2abc9902d,10.71758/refodat.60,https://doi.org/10.71758/refodat.60,core_rf_gpx
+Oryx,uav1_to_Rx4,LocationRx.h5,44200,2493d90178796bd9dca6c3fb78419e0b1a2cc4a84df40108e82f7839c892298f,10.71758/refodat.60,https://doi.org/10.71758/refodat.60,core_rf_gpx
+Oryx,uav1_to_Rx4,FrequencyResponses.h5,480967056,e130de97dd72d0be139d6a41eba3d021ed6edd2a188f915c85ba607dbdae3b19,10.71758/refodat.60,https://doi.org/10.71758/refodat.60,core_rf_gpx
+Oryx,uav1_to_uav2,LocationTx.h5,31600,f560a5d303eca5740cfb0918fd9598ae9bb48da59d4c4e2a7030e8b2abc9902d,10.71758/refodat.60,https://doi.org/10.71758/refodat.60,core_rf_gpx
+Oryx,uav1_to_uav2,LocationRx.h5,31600,f30dce9303f92f587a8dbe2bca46941c3ab658433cfc80f6827b69241cf95c45,10.71758/refodat.60,https://doi.org/10.71758/refodat.60,core_rf_gpx
+Oryx,uav1_to_uav2,FrequencyResponses.h5,480967056,9665b0a4e9a5e9dc99d7dc8ffde9f2dd7232148516dab83477c03260835096f3,10.71758/refodat.60,https://doi.org/10.71758/refodat.60,core_rf_gpx
+Oryx,uav1_to_uav3,LocationTx.h5,31600,f560a5d303eca5740cfb0918fd9598ae9bb48da59d4c4e2a7030e8b2abc9902d,10.71758/refodat.60,https://doi.org/10.71758/refodat.60,core_rf_gpx
+Oryx,uav1_to_uav3,LocationRx.h5,31600,ec5471360395210a56b221256ef126a4f18dae2aa476d2fce844b95cd7454972,10.71758/refodat.60,https://doi.org/10.71758/refodat.60,core_rf_gpx
+Oryx,uav1_to_uav3,FrequencyResponses.h5,480967056,3d86fc9b0fc7a41c4e730bbadc7df11d5d3b6e4ce1be6f0c5d0f18bbfa613174,10.71758/refodat.60,https://doi.org/10.71758/refodat.60,core_rf_gpx
+Oryx,uav1_to_uav4,LocationTx.h5,31600,f560a5d303eca5740cfb0918fd9598ae9bb48da59d4c4e2a7030e8b2abc9902d,10.71758/refodat.60,https://doi.org/10.71758/refodat.60,core_rf_gpx
+Oryx,uav1_to_uav4,LocationRx.h5,31600,14d47fd8e84e5f5517d60712f85e5776476ac746586a6595602c5b7001ba4e53,10.71758/refodat.60,https://doi.org/10.71758/refodat.60,core_rf_gpx
+Oryx,uav1_to_uav4,FrequencyResponses.h5,480967056,be5133a3260e56910561a71ce6fcad537a476ced7403593e574fbbfe1eb0be97,10.71758/refodat.60,https://doi.org/10.71758/refodat.60,core_rf_gpx
+AERPAW,DATASET,a2a.csv,316241,975c9186fb50842eaab3ad6d01f3d3983e2cf7a61b5ccd90b802c5b85d951221,10.5061/dryad.z34tmpgws,https://doi.org/10.5061/dryad.z34tmpgws,core_rf_gpx
+AERPAW,DATASET,a2a.npz,76322,ec158bd672fddf1179aae3d9d604b4dad2289f46ec711c34cef37359afba7296,10.5061/dryad.z34tmpgws,https://doi.org/10.5061/dryad.z34tmpgws,core_rf_gpx
+AERPAW,DATASET,a2a.sigmf-meta,3109949,47638e4771e449a33293306527397e8cb4c547100683a1de8ebae58e3cca502b,10.5061/dryad.z34tmpgws,https://doi.org/10.5061/dryad.z34tmpgws,core_rf_gpx
+AERPAW,DATASET,a2a.sigmf-data,3979584000,17ddd3921c96ddc3c606b276018094b53785755bc7cae985796f0e76163e6567,10.5061/dryad.z34tmpgws,https://doi.org/10.5061/dryad.z34tmpgws,core_rf_gpx
+Dryad flocking,archive,flight_logs.zip,7058698,ca1e38129f2751b4bbfe6f80218faf85cf7727315a3b254043e1a5a7166be647,10.5061/dryad.mq85r61,https://doi.org/10.5061/dryad.mq85r61,core_rf_gpx
+Amazon Precision GNSS,archive,Amazon_Precision_GNSS_trajectories.zip,15288709,b7b8a2d878026605d59aa87fbdb88f77e3650b102d59e43fbba8575d583df91e,10.1145/3557915.3561031,https://github.com/amazon-science/precision-gnss,gnss_mav
+Zurich Urban MAV,archive,AGZ_subset.zip,279153939,e79bf9d3da628745b83bb24bde5a7117d53002111a3b3f59a02f4d134bba8d1c,10.1177/0278364917702237,https://rpg.ifi.uzh.ch/zurichmavdataset.html,gnss_mav

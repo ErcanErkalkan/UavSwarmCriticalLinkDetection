@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Cite this software, synthetic data, and numerical results package using the metadata below. Historical archived releases carry separate Zenodo DOIs."
+title: "UAV Swarm Critical Link Detection: Simulation Code, Synthetic Decision Data, Results, and Figures"
+type: software
+version: "2.0.0"
+date-released: 2026-12-19
+repository-code: "https://github.com/ErcanErkalkan/UavSwarmCriticalLinkDetection"
+url: "https://github.com/ErcanErkalkan/UavSwarmCriticalLinkDetection/tree/main/research_artifacts/latest"
+authors:
+  - family-names: "Erkalkan"
+    given-names: "Ercan"
+    affiliation: "Marmara University"
+    orcid: "https://orcid.org/0000-0001-9259-7112"
+keywords:
+  - "UAV swarms"
+  - "network partition warnings"
+  - "measurement uncertainty"
+  - "temporal dependence"
+  - "synthetic data"
+  - "simulation"
